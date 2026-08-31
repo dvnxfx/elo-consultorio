@@ -24,12 +24,13 @@ app.use('/contato', contatoRoutes);
 const PORT = process.env.PORT || 3000;
 
 mongoose.connect(process.env.MONGO_URI)
-.then(() => {
-  console.log('MongoDB conectado com sucesso!');
+  .then(() => console.log('MongoDB conectado com sucesso!'))
+  .catch(err => console.error('Erro ao conectar no MongoDB:', err));
+
+if (process.env.NODE_ENV !== 'production') {
   app.listen(PORT, () => {
     console.log(`Servidor rodando na porta ${PORT}`);
   });
-})
-.catch(err => {
-  console.error('Erro ao conectar no MongoDB:', err);
-});
+}
+
+module.exports = app;
