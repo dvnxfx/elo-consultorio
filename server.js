@@ -12,7 +12,6 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 
-
 app.get('/', (req, res) => {
   res.render('index');
 });
@@ -21,7 +20,6 @@ app.get('/alocamento', (req, res) => {
   res.render('sublocacao');
 });
 app.use('/contato', contatoRoutes);
-
 
 const PORT = process.env.PORT || 3000;
 

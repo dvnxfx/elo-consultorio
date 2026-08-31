@@ -52,10 +52,6 @@ body { font-family: var(--fonte-principal); color: var(--texto-principal); backg
   gap: 15px; 
   text-decoration: none; 
   color: inherit; 
-  /* position: absolute; */
-  /* left: 50%;
-  transform: translateX(-50%);
-  transition: all 0.5s ease; */
 }
 .logo-img { 
   height: 60px; 
@@ -74,9 +70,6 @@ body { font-family: var(--fonte-principal); color: var(--texto-principal); backg
   display: flex; 
   margin-left: auto;
   margin-right: 30px;
-  /* opacity: 0;
-  visibility: hidden;
-  transition: all 0.5s ease; */
 }
 
 .nav-links { 
@@ -105,11 +98,7 @@ body { font-family: var(--fonte-principal); color: var(--texto-principal); backg
   font-size: 2.5rem; 
   cursor: pointer; 
   color: var(--texto-principal); 
-  /* opacity: 0;
-  visibility: hidden;
-  transition: all 0.5s ease; */
 }
-
 
 .elo-header.rolou {
   padding: 15px 40px;
@@ -117,13 +106,6 @@ body { font-family: var(--fonte-principal); color: var(--texto-principal); backg
   background-color: var(--fundo-offwhite); 
   border-bottom: 1px solid var(--rosa-blush);
 }
-
-
-/* .elo-header.rolou .logo {
-  left: 50px; 
-  transform: translateX(0);
-} */
-
 
 .elo-header.rolou .logo-img { 
   height: 38px; 
@@ -342,7 +324,6 @@ body { font-family: var(--fonte-principal); color: var(--texto-principal); backg
   width: 100%;
 }
 
-
 .servico-card p {
   max-height: 0;
   overflow: hidden;
@@ -423,7 +404,7 @@ button[type="submit"]:hover {
 .social-icons-contato a {
   background-color: var(--rose-mais-escuro);
   color: var(--texto-claro);
-  border-radius: 50%; /* Garante que continuará totalmente redondo */
+  border-radius: 50%; 
   transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
@@ -442,8 +423,8 @@ button[type="submit"]:hover {
 
 .whatsapp-flutuante:hover,
 .social-icons-contato a:hover {
-  transform: scale(1.15); /* Cresce um pouco ao passar o mouse */
-  background-color: var(--rose-escuro); /* Muda para a cor mais clara no hover */
+  transform: scale(1.15); 
+  background-color: var(--rose-escuro); 
 }
 
 .social-icons-contato {
@@ -461,6 +442,7 @@ button[type="submit"]:hover {
   justify-content: center;
   box-shadow: 0 4px 10px rgba(0,0,0,0.08);
 }
+
 @media (max-width: 768px) {
 
   .elo-header { 
@@ -469,7 +451,6 @@ button[type="submit"]:hover {
     display: flex;
     align-items: center;
   }
-
 
   .menu-toggle { 
     display: block !important;
@@ -515,7 +496,6 @@ button[type="submit"]:hover {
     height: 35px; 
   }
 
-
   .elo-header.rolou .logo {
     left: 20px; 
   }
@@ -527,21 +507,6 @@ button[type="submit"]:hover {
 
 }
 
-
-/* .historia-bloco {
-  display: flex;
-  align-items: center;
-  gap: 60px;
-  background: #FFFFFF;
-  padding: 50px;
-  border-radius: 30px;
-  box-shadow: 0 15px 40px rgba(74, 65, 59, 0.05);
-  border: 1px solid var(--rosa-blush);
-  margin-bottom: 50px;
-  position: relative;
-} */
-
-
 .historia-bloco.inverso {
   flex-direction: row-reverse;
 }
@@ -550,7 +515,6 @@ button[type="submit"]:hover {
 .historia-slider {
   flex: 1;
 }
-
 
 .historia-texto p {
   text-align: justify;
@@ -565,7 +529,6 @@ button[type="submit"]:hover {
   margin-bottom: 0;
 }
 
-
 .historia-slider {
   position: relative;
   width: 100%;
@@ -575,7 +538,6 @@ button[type="submit"]:hover {
   box-shadow: 0 10px 30px rgba(125, 79, 74, 0.12);
   border: 4px solid #FFFFFF;
 }
-
 
 .historia-slide {
   position: absolute;
@@ -593,7 +555,6 @@ button[type="submit"]:hover {
   opacity: 1;
   transform: scale(1);
 }
-
 
 @media (max-width: 900px) {
   .historia-bloco, 
@@ -638,7 +599,6 @@ button[type="submit"]:hover {
   box-sizing: border-box;
 }
 
-
 .shape-background {
   position: absolute;
   top: 0;
@@ -654,7 +614,6 @@ button[type="submit"]:hover {
   height: 100%;
   fill: #f0e4e1;
 }
-
 
 .slide-content {
   position: relative;
@@ -698,7 +657,6 @@ button[type="submit"]:hover {
   text-align: justify;
 }
 
-
 .carousel-nav {
   display: flex;
   align-items: center;
@@ -740,138 +698,79 @@ button[type="submit"]:hover {
   transition: 0.3s ease;
 }
 
-#nossa-historia.secao-historia-canvas,
-#nossa-historia {
-  background-color: var(--rose-mais-escuro);
-  padding: 80px 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-#nossa-historia .titulo-secao {
-  font-size: 2.8rem;
-  margin-bottom: 40px;
-  color: var(--rosa-blush) !important;
-}
-
-.carousel-container {
+.historia-wrapper {
   position: relative;
-  width: 100%;
-  max-width: 1050px;
-  margin: 0 auto;
+  background-color: var(--fundo-offwhite);
+  padding: 100px 0;
   overflow: hidden;
-}
-
-.carousel-track {
-  display: flex;
-  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
-  width: 100%;
-}
-
-.slide {
-  position: relative;
-  min-width: 100%;
-  height: 520px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-  overflow: hidden;
-}
-
-
-.estrela-fundo-absoluta {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 105%;
-  height: 100%;
   z-index: 1;
-  pointer-events: none;
 }
 
-.estrela-fundo-absoluta svg {
-  width: 100%;
-  height: 100%;
-  fill: var(--rosa-blush);
-}
-
-.slide-curva-lateral {
-  background-color: #2b2221;
-}
-
-.curva-lateral-fundo {
+.bg-onda-fluida {
   position: absolute;
   top: 0;
-  right: 0;
-  width: 35%;
+  left: 0;
+  width: 100%;
   height: 100%;
-  z-index: 1;
+  z-index: -1;
   pointer-events: none;
 }
 
-.curva-lateral-fundo svg {
-  width: 100%;
-  height: 100%;
-  fill: var(--rosa-blush);
-}
-
-.slide-content-wrapper {
+.relative-z {
   position: relative;
   z-index: 2;
-  width: 100%;
-  height: 100%;
+}
+
+.historia-wrapper .titulo-secao {
+  font-size: 2.8rem;
+  margin-bottom: 70px;
+  color: var(--rosa-po) !important;
+}
+
+
+.historia-bloco {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0 45px;
-  box-sizing: border-box;
-  gap: 30px;
+  gap: 60px;
+  margin-bottom: 90px; 
 }
 
-.texto-dentro-estrela {
+.historia-bloco:last-child {
+  margin-bottom: 0;
+}
+
+.historia-inverso {
+  flex-direction: row-reverse;
+}
+
+.texto-fluido-bloco {
   flex: 1.2;
-  max-width: 480px;
-  padding: 20px;
-  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(240, 228, 225, 0.5);
 }
 
-.texto-dentro-estrela p {
+.texto-fluido-bloco p {
   font-family: var(--fonte-principal);
-  font-size: 1.02rem;
-  line-height: 1.85;
+  font-size: 1.1rem;
+  line-height: 1.8;
   color: var(--texto-principal);
   text-align: justify;
   margin: 0;
 }
 
-.texto-lateral-bloco {
-  flex: 1.2;
-  max-width: 480px;
-  padding: 20px;
-  box-sizing: border-box;
-}
-
-.texto-lateral-bloco p {
-  font-family: var(--fonte-principal);
-  font-size: 1.02rem;
-  line-height: 1.85;
-  color: var(--fundo-offwhite);
-  text-align: justify;
-  margin: 0;
-}
-
-
 .midia-sobreposta {
-  flex: 0.9;
+  flex: 1;
   position: relative;
-  height: 440px;
-  max-width: 440px;
+  height: 420px;
+  width: 100%;
   overflow: hidden;
-  border-radius: 12px;
-  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  background-color: var(--rosa-blush);
 }
 
 .midia-sobreposta .bg-img {
@@ -882,93 +781,28 @@ button[type="submit"]:hover {
   height: 100%;
   object-fit: cover;
   opacity: 0;
-  transition: opacity 0.5s ease-in-out;
+  transition: opacity 1s ease-in-out;
 }
 
 .midia-sobreposta .bg-img.active {
   opacity: 1;
 }
 
-.carousel-nav {
-  position: relative;
-  z-index: 3;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  margin-top: 30px;
-}
-
-.carousel-nav button {
-  background: transparent;
-  border: 1px solid var(--rosa-blush);
-  color: var(--rosa-blush);
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.3s ease;
-  font-size: 1rem;
-}
-
-.carousel-nav button:hover {
-  background-color: var(--rosa-blush);
-  color: var(--rose-mais-escuro);
-}
-
-.carousel-dots {
-  display: flex;
-  gap: 8px;
-}
-
-.dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background-color: rgba(240, 228, 225, 0.35);
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.dot.active {
-  background-color: var(--rosa-blush);
-  transform: scale(1.3);
-}
-
-
-@media (max-width: 860px) {
-  .slide {
-    height: auto;
-    min-height: auto;
-    padding: 40px 15px;
+@media (max-width: 900px) {
+  .historia-bloco,
+  .historia-inverso {
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 60px;
   }
-
-  .slide-content-wrapper {
-    flex-direction: column !important;
-    padding: 0;
-    gap: 20px;
+  .texto-fluido-bloco {
+    padding: 25px;
   }
-
-  .texto-dentro-estrela,
-  .texto-lateral-bloco {
-    max-width: 90%;
-    padding: 10px;
-  }
-
-  .texto-dentro-estrela p,
-  .texto-lateral-bloco p {
-    font-size: 0.92rem;
-    line-height: 1.65;
-  }
-
-  .estrela-fundo-absoluta,
-  .curva-lateral-fundo {
-    display: none;
+  .midia-sobreposta {
+    height: 320px;
   }
 }
+
 
 /*sublocação*/
 
@@ -1148,7 +982,7 @@ button[type="submit"]:hover {
 
 .card-detalhes-interno {
   margin-top: 30px;
-  background: rgba(255, 255, 255, 0.06);
+  background: #DDBFB8;
   padding: 25px;
   border-radius: 20px;
   border: 1px solid rgba(240, 228, 225, 0.15);
@@ -1163,14 +997,14 @@ button[type="submit"]:hover {
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--rosa-blush);
+  color: var(--texto-principal);
   font-weight: 600;
   margin-bottom: 4px;
 }
 
 .card-detalhes-interno .detalhe-texto {
   font-size: 1rem;
-  color: var(--texto-claro);
+  color: var(--texto-principal);
   line-height: 1.5;
   margin: 0;
   opacity: 0.9;
@@ -1178,21 +1012,21 @@ button[type="submit"]:hover {
 
 .card-detalhes-interno .detalhe-divisor {
   height: 1px;
-  background-color: rgba(240, 228, 225, 0.15);
+  background-color: var(--texto-principal);
   width: 100%;
 }
 
 .card-detalhes-interno .detalhe-valor {
   font-size: 1.3rem;
-  color: var(--rosa-blush);
+  color: var(--texto-principal);
   font-weight: bold;
-  font-family: var(--fonte-titulo);
+  font-family: var(--fonte-principal);
 }
 
 .card-detalhes-interno .detalhe-unidade {
   font-size: 0.9rem;
   font-weight: normal;
   font-family: var(--fonte-principal);
-  color: var(--texto-claro);
+  color: var(--texto-principal);
   opacity: 0.8;
 }
